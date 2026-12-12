@@ -27,6 +27,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0231-power-of-two) |
@@ -72,6 +73,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0040-combination-sum-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0090-subsets-ii) |
@@ -401,6 +403,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0039-combination-sum](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0090-subsets-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0797-all-paths-from-source-to-target) |
 ## Linked List
