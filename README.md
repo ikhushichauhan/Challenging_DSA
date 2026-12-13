@@ -99,6 +99,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0735-asteroid-collision](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0840-magic-squares-in-grid](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0840-magic-squares-in-grid) |
 | [0860-lemonade-change](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0896-monotonic-array) |
@@ -228,6 +229,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0455-assign-cookies](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0912-sort-an-array](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -290,6 +292,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0455-assign-cookies](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0605-can-place-flowers) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0860-lemonade-change](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0860-lemonade-change) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -363,6 +366,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0227-basic-calculator-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0735-asteroid-collision) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2211-count-collisions-on-a-road](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/2211-count-collisions-on-a-road) |
 ## Queue
@@ -385,6 +389,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0085-maximal-rectangle) |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0768-max-chunks-to-make-sorted-ii) |
 ## Segment Tree
 |  |
 | ------- |
