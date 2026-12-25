@@ -73,6 +73,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0039-combination-sum](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0078-subsets) |
@@ -411,6 +412,7 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 | [0039-combination-sum](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0090-subsets-ii) |
@@ -489,4 +491,8 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0797-all-paths-from-source-to-target) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
