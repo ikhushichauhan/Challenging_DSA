@@ -495,4 +495,8 @@ This repository is a personal coding journal where I solve one LeetCode problem 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0051-n-queens) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/ikhushichauhan/Challenging_DSA/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
